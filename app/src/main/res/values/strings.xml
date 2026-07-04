@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">экзамен МДК.01.03</string>
+
+    <string name="hint_login">Илья</string>
+    <string name="hint_password">Пароль</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="login_btn">Авторизоваться</string>
+    <string name="logo">logo</string>
+
+    <string name="hello_prefix">Привет, </string>
+    <string name="exclamation">!</string>
+
+    <string name="news_title_1">Перелёты во Владивосток и обратно всего за 2000 р.</string>
+    <string name="news_date_1">22 декабря, в 11:20</string>
+    <string name="news_title_2">Документы в подарок</string>
+    <string name="news_date_2">23 декабря, в 09:10</string>
+
+    <string name="btn_logout">Выйти</string>
+    <string name="btn_online">Онлайн</string>
+    <string name="btn_call">Звонок</string>
+
+    <string name="statistic_title">Статистика</string>
+    <string name="option_departure">Отображать время вылета рейса</string>
+    <string name="option_arrival">Отображать время посадки рейса</string>
+    <string name="option_duration">Отображать длительность полета</string>
+    <string name="btn_reset">Сбросить настройки</string>
+</resources>
