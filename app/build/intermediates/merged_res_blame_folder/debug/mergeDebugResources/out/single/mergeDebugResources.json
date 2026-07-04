@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_card_bg.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_circle_logo.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_circle_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\layout_activity_access_manager.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\layout\\activity_access_manager.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_circle_keypad.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_circle_keypad.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_exit.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_airplane.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_airplane.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_logout_white.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_logout_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_eye.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_eye.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_img.png.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\img.png"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_call.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_circle_call.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_circle_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\layout_activity_phone.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\layout\\activity_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\layout_activity_statistic.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\layout\\activity_statistic.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_circle_avatar.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_circle_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_card_image_top.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_card_image_top.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_underline.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_underline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\layout_activity_personal_data.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\layout\\activity_personal_data.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_globe.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_globe.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_ic_backspace.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\ic_backspace.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_button_cyan_small.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_button_cyan_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-debug-31:\\drawable_shape_button_cyan.xml.flat",
+        "source": "C:\\Users\\Евгений\\.gradle\\daemon\\9.0-milestone-1\\com.example.examapp-main-33:\\drawable\\shape_button_cyan.xml"
+    }
+]

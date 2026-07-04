@@ -25,4 +25,6 @@
     <string name="option_arrival">Отображать время посадки рейса</string>
     <string name="option_duration">Отображать длительность полета</string>
     <string name="btn_reset">Сбросить настройки</string>
+    <string name="phone_number">+7 901 671 45 74</string>
+    <string name="call_label">Call</string>
 </resources>

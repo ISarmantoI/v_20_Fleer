@@ -25,6 +25,8 @@
             android:name=".Statistic"
             android:exported="false" />
 
+        <activity android:name=".Phone"
+            android:exported="false" />
     </application>
 
 </manifest>

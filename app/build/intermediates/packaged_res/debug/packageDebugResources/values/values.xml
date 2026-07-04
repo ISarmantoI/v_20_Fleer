@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="card_bg">#F4F5F7</color>
+    <color name="cyan_light">#E4F7FC</color>
+    <color name="cyan_primary">#29C5F0</color>
+    <color name="dark_text">#232335</color>
+    <color name="gray_hint">#AFAFAF</color>
+    <color name="gray_line">#D9D9D9</color>
+    <color name="pink_accent">#FF4E7D</color>
+    <color name="statistic_text">#8A8A8A</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">экзамен МДК.01.03</string>
+    <string name="btn_call">Звонок</string>
+    <string name="btn_logout">Выйти</string>
+    <string name="btn_online">Онлайн</string>
+    <string name="btn_reset">Сбросить настройки</string>
+    <string name="call_label">Call</string>
+    <string name="exclamation">!</string>
+    <string name="hello_prefix">Привет, </string>
+    <string name="hint_login">Илья</string>
+    <string name="hint_password">Пароль</string>
+    <string name="login_btn">Авторизоваться</string>
+    <string name="logo">logo</string>
+    <string name="news_date_1">22 декабря, в 11:20</string>
+    <string name="news_date_2">23 декабря, в 09:10</string>
+    <string name="news_title_1">Перелёты во Владивосток и обратно всего за 2000 р.</string>
+    <string name="news_title_2">Документы в подарок</string>
+    <string name="option_arrival">Отображать время посадки рейса</string>
+    <string name="option_departure">Отображать время вылета рейса</string>
+    <string name="option_duration">Отображать длительность полета</string>
+    <string name="phone_number">+7 901 671 45 74</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="statistic_title">Статистика</string>
+    <style name="Theme.ExamApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/cyan_primary</item>
+        <item name="colorPrimaryDark">@color/cyan_primary</item>
+        <item name="colorAccent">@color/cyan_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

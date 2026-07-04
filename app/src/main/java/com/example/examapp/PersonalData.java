@@ -11,6 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import android.net.Uri;
 
 public class PersonalData extends AppCompatActivity {
 
@@ -49,7 +50,8 @@ public class PersonalData extends AppCompatActivity {
 
         Button btnCall = findViewById(R.id.btnCall);
         btnCall.setOnClickListener(v -> {
-            // Переход в системное приложение "Телефон" не реализуется в рамках задания
-        });
-    }
+            Intent dialIntent = new Intent(Intent.ACTION_DIAL);
+            dialIntent.setData(Uri.parse("tel:+79016714574"));
+            startActivity(dialIntent);
+        });    }
 }
